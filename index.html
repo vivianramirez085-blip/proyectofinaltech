@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi proyecto CSS — Proyecto Final</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Instrument+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== NAVBAR (position: fixed + flexbox) ===== -->
+    <nav class="navbar">
+        <div class="nav-logo">CSS<span>Project</span></div>
+        <button class="nav-toggle" aria-label="Abrir menú">&#9776;</button>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#herencia">Herencia</a></li>
+            <li><a href="#flexbox">Flexbox</a></li>
+            <li><a href="#grid">Grid</a></li>
+            <li><a href="#position">Position</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="inicio">
+        <div class="hero-tag">Proyecto Final · CSS 2026</div>
+        <h1>Aprendiendo<br><em>CSS</em> de verdad.</h1>
+        <p class="hero-desc">
+            Una página que reúne todos los conceptos del módulo: herencia, selectores,
+            box model, flexbox, grid, position y media queries.
+        </p>
+        <div class="hero-btns">
+            <a href="#herencia" class="btn btn-primary">Ver contenido</a>
+            <a href="#contacto" class="btn btn-ghost">Contacto</a>
+        </div>
+        <div class="hero-badge">Responsivo ✓</div>
+    </section>
+
+    <!-- ===== SECCIÓN HERENCIA (tu .contenedor original, expandido) ===== -->
+    <section class="seccion" id="herencia">
+        <h2 class="seccion-titulo">Herencia en CSS</h2>
+        <p class="seccion-desc">El color y la tipografía se heredan desde el contenedor padre hacia los elementos hijos.</p>
+
+        <!-- Tu contenedor original conservado -->
+        <div class="contenedor">
+            <h3>Sección de ejemplo</h3>
+            <p>Este texto <strong>hereda estilos</strong> del contenedor.</p>
+            <p>Otro párrafo dentro del contenedor.</p>
+            <ul>
+                <li>Elemento uno</li>
+                <li>Elemento dos</li>
+                <li>Elemento tres</li>
+            </ul>
+        </div>
+
+        <!-- Nuevo: tarjetas de conceptos -->
+        <div class="tarjetas-conceptos">
+            <div class="tarjeta reveal">
+                <div class="tarjeta-icono">🎨</div>
+                <h4>Selectores</h4>
+                <p>Clase, etiqueta, ID, pseudo-clases y atributos.</p>
+            </div>
+            <div class="tarjeta reveal">
+                <div class="tarjeta-icono">📦</div>
+                <h4>Box Model</h4>
+                <p>Margin, padding, border y content bien aplicados.</p>
+            </div>
+            <div class="tarjeta reveal">
+                <div class="tarjeta-icono">🔗</div>
+                <h4>Especificidad</h4>
+                <p>Cascada e importancia en la resolución de estilos.</p>
+            </div>
+            <div class="tarjeta reveal">
+                <div class="tarjeta-icono">✍️</div>
+                <h4>Fuentes</h4>
+                <p>Google Fonts y propiedades tipográficas avanzadas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECCIÓN FLEXBOX ===== -->
+    <section class="seccion seccion--oscura" id="flexbox">
+        <h2 class="seccion-titulo seccion-titulo--claro">Flexbox</h2>
+        <p class="seccion-desc seccion-desc--claro">Distribución y alineación de elementos en una dimensión.</p>
+
+        <h3 class="subseccion-titulo">justify-content: center</h3>
+        <!-- Tu contenedor-flex original -->
+        <div class="contenedor-flex">
+            <div class="caja">Caja 1</div>
+            <div class="caja">Caja 2</div>
+            <div class="caja">Caja 3</div>
+        </div>
+
+        <h3 class="subseccion-titulo">justify-content: space-around + align-items: center</h3>
+        <!-- Tu contenedor-alineacion original -->
+        <div class="contenedor-alineacion">
+            <div class="item">A</div>
+            <div class="item">B</div>
+            <div class="item">C</div>
+            <div class="item">D</div>
+        </div>
+
+        <h3 class="subseccion-titulo">flex-wrap + alineación multilínea</h3>
+        <!-- Nuevo: multilínea -->
+        <div class="contenedor-multilinea">
+            <div class="item-multi reveal">1</div>
+            <div class="item-multi reveal">2</div>
+            <div class="item-multi reveal">3</div>
+            <div class="item-multi reveal">4</div>
+            <div class="item-multi reveal">5</div>
+            <div class="item-multi reveal">6</div>
+        </div>
+    </section>
+
+    <!-- ===== SECCIÓN GRID ===== -->
+    <section class="seccion" id="grid">
+        <h2 class="seccion-titulo">CSS Grid</h2>
+        <p class="seccion-desc">Layouts de dos dimensiones: columnas y filas simultáneas.</p>
+
+        <div class="grid-galeria">
+            <div class="grid-item grid-item--grande reveal">
+                <span>Grande · grid-column: span 2</span>
+            </div>
+            <div class="grid-item reveal"><span>Normal</span></div>
+            <div class="grid-item reveal"><span>Normal</span></div>
+            <div class="grid-item reveal"><span>Normal</span></div>
+            <div class="grid-item grid-item--ancho reveal">
+                <span>Ancho completo · grid-column: 1 / -1</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECCIÓN POSITION ===== -->
+    <section class="seccion seccion--oscura" id="position">
+        <h2 class="seccion-titulo seccion-titulo--claro">Position en CSS</h2>
+        <p class="seccion-desc seccion-desc--claro">static, relative, absolute, fixed y sticky.</p>
+
+        <div class="position-demo-row">
+            <!-- Tu contenedor-position original -->
+            <div class="demo-bloque">
+                <h3 class="subseccion-titulo">relative + absolute</h3>
+                <div class="contenedor-position">
+                    <div class="caja-normal">Caja normal (static)</div>
+                    <div class="caja-absoluta">Absoluta</div>
+                </div>
+            </div>
+
+            <!-- Nuevo: sticky demo -->
+            <div class="demo-bloque">
+                <h3 class="subseccion-titulo">position: sticky</h3>
+                <div class="sticky-wrapper">
+                    <div class="sticky-header">📌 Sticky Header</div>
+                    <div class="sticky-content">
+                        <p>Elemento 1</p>
+                        <p>Elemento 2</p>
+                        <p>Elemento 3</p>
+                        <p>Elemento 4</p>
+                        <p>Elemento 5</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nuevo: z-index demo -->
+            <div class="demo-bloque">
+                <h3 class="subseccion-titulo">z-index</h3>
+                <div class="zindex-wrapper">
+                    <div class="z-caja z-caja--1 reveal">z: 1</div>
+                    <div class="z-caja z-caja--2 reveal">z: 2</div>
+                    <div class="z-caja z-caja--3 reveal">z: 3</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACTO ===== -->
+    <section class="seccion" id="contacto">
+        <h2 class="seccion-titulo">Contacto</h2>
+        <p class="seccion-desc">¿Tienes preguntas? Mándame un mensaje.</p>
+
+        <form class="formulario" onsubmit="enviarFormulario(event)">
+            <div class="form-fila">
+                <div class="form-grupo">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" placeholder="Tu nombre" required>
+                </div>
+                <div class="form-grupo">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="tu@email.com" required>
+                </div>
+            </div>
+            <div class="form-grupo">
+                <label for="asunto">Asunto</label>
+                <input type="text" id="asunto" placeholder="¿De qué quieres hablar?">
+            </div>
+            <div class="form-grupo">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Enviar mensaje →</button>
+        </form>
+    </section>
+
+    <!-- ===== FOOTER (flexbox) ===== -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-marca">
+                <div class="nav-logo">CSS<span>Project</span></div>
+                <p>Proyecto Final · Módulo CSS 2026</p>
+            </div>
+            <div class="footer-links">
+                <strong>Secciones</strong>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#herencia">Herencia</a></li>
+                    <li><a href="#flexbox">Flexbox</a></li>
+                    <li><a href="#grid">Grid</a></li>
+                    <li><a href="#position">Position</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <strong>Recursos</strong>
+                <ul>
+                    <li><a href="https://developer.mozilla.org" target="_blank">MDN Docs</a></li>
+                    <li><a href="https://css-tricks.com" target="_blank">CSS Tricks</a></li>
+                    <li><a href="https://flexboxfroggy.com" target="_blank">Flexbox Froggy</a></li>
+                    <li><a href="https://cssgridgarden.com" target="_blank">Grid Garden</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Hecho con HTML + CSS · Fundamentos del Desarrollo Web 2026</p>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar: toggle mobile
+        const toggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        toggle.addEventListener('click', () => navLinks.classList.toggle('nav-open'));
+        document.querySelectorAll('.nav-links a').forEach(a =>
+            a.addEventListener('click', () => navLinks.classList.remove('nav-open'))
+        );
+
+        // Navbar: fondo al hacer scroll
+        window.addEventListener('scroll', () => {
+            document.querySelector('.navbar').classList.toggle('navbar--scroll', scrollY > 40);
+        });
+
+        // Formulario
+        function enviarFormulario(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button[type="submit"]');
+            btn.textContent = '¡Enviado! ✓';
+            btn.style.background = '#2a9d5c';
+            btn.disabled = true;
+        }
+
+        // Scroll reveal
+        const io = new IntersectionObserver(entries =>
+            entries.forEach(en => { if (en.isIntersecting) en.target.classList.add('visible'); }),
+            { threshold: 0.1 }
+        );
+        document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    </script>
+</body>
+</html>
